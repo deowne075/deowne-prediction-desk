@@ -1,0 +1,14 @@
+# Repo-to-tape order tagging for bot.py.
+#
+# Fill in after your FIRST commit:
+#   RACE_COMMIT8  the first 8 hex chars of your submitted commit SHA
+#   TAG_PREFIX    "mf1." + RACE_COMMIT8 + "."   (e.g. mf1.abc12345.)
+#
+# bot.py builds client_order_id = TAG_PREFIX + <n> with <n> strictly increasing
+# from TAG_START (default 1; the last-used n is persisted in .tag_state.json so a
+# restart never reuses an id). The environment variables TAG_PREFIX / RACE_COMMIT8
+# / TAG_START win over the values in this file.
+
+RACE_COMMIT8=
+TAG_PREFIX=
+TAG_START=1

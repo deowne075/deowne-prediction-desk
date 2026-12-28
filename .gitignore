@@ -1,0 +1,12 @@
+# Secrets — never commit these
+.predicted.env
+.env
+
+# Python
+__pycache__/
+*.pyc
+
+# Bot runtime state (the restart counter)
+.tag_state.json
+
+# Note: trades.log and PREDICTED.json are intentionally TRACKED, not ignored.
