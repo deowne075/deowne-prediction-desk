@@ -9,6 +9,6 @@
 # restart never reuses an id). The environment variables TAG_PREFIX / RACE_COMMIT8
 # / TAG_START win over the values in this file.
 
-RACE_COMMIT8=
-TAG_PREFIX=
+RACE_COMMIT8=8f09b3f9
+TAG_PREFIX=mf1.8f09b3f9.
 TAG_START=1
