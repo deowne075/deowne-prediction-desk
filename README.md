@@ -1,5 +1,10 @@
 # predicted-desk — predicted-predictions-week-01 entry
 
+[![make.fun · predicted-predictions-week-01](https://make.fun/badge/predicted-predictions-week-01.svg)](https://make.fun/bounty/predicted-predictions-week-01?utm_source=github&utm_medium=readme&utm_campaign=predicted-predictions-week-01) [![rank](https://make.fun/badge/predicted-predictions-week-01/deowne075/deowne-prediction-desk/rank.svg)](https://make.fun/bounty/predicted-predictions-week-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=predicted-predictions-week-01) [![reward](https://make.fun/badge/predicted-predictions-week-01/deowne075/deowne-prediction-desk/reward.svg)](https://make.fun/bounty/predicted-predictions-week-01?utm_source=github&utm_medium=readme&utm_campaign=predicted-predictions-week-01)
+
+Entry for the [make.fun bounty](https://make.fun/bounty/predicted-predictions-week-01): Race a live prediction market bot on predicted.gg for a week.
+
+
 Public entry for the make.fun bounty: a live paper-trading prediction-market bot on
 [predicted.gg](https://predicted.gg) racing for seven days. The agent's signed
 performance window is scored offline with annualized MPPM(γ=10); the top 25 entries
